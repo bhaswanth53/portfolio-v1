@@ -1,8 +1,14 @@
 ---
+interface SectionProps {
+    class?: string
+}
 
+const {
+    class: className = ""
+} = Astro.props as SectionProps;
 ---
 
-<section class="section">
+<section class:list={["section", className]}>
     <div class="container">
         <slot/>
     </div>
