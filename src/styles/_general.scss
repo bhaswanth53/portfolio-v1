@@ -1,0 +1,12 @@
+html,
+body {
+    @apply m-0 w-full min-h-full bg-light;
+}
+
+.section {
+    @apply w-full border-t border-dotted border-dark-light border-dark-light flex items-center justify-center;
+
+    .container {
+        @apply w-[85%] max-w-[1320px] border-l border-r border-dotted border-dark-light p-9;
+    }
+}
