@@ -1,27 +1,31 @@
 .hero {
-    @apply h-[50dvh];
+    @apply min-h-[60dvh];
 
     .container {
-        @apply flex items-center justify-center;
+        @apply flex items-center justify-center min-h-[60dvh];
     }
 
     &__content {
-        @apply w-full flex flex-col gap-3 justify-center items-center;
+        @apply w-full flex flex-col gap-4 justify-center items-center;
 
         .label {
-            @apply text-dark-light text-sm font-label;
+            @apply text-dark-light text-center text-sm font-label;
         }
 
         h2 {
-            @apply text-dark text-5xl font-heading font-semibold;
+            @apply text-dark text-center text-7xl font-heading font-semibold;
         }
 
         h3 {
-            @apply text-dark-light text-3xl font-heading;
+            @apply text-dark-light text-center text-4xl font-heading;
         }
 
         .description {
-            @apply text-dark-light text-lg font-text;
+            @apply text-dark-light text-center text-xl font-text;
+        }
+
+        .explore {
+            @apply mt-5;
         }
     }
 }

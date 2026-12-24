@@ -1,8 +1,54 @@
 ---
+import type { string } from "astro:schema";
 
+export enum ButtonTypes {
+    RIBBON = "ribbon",
+    SOLID = "solid",
+    LAYERED = "layered"
+}
+
+export enum ButtonThemes {
+    PRIMARY = "primary",
+    SECONDARY = "secondary"
+}
+
+export enum ButtonSizes {
+    XSMALL = "xsmall",
+    SMALL = "small",
+    MEDIUM = "medium",
+    LARGE = "large"
+}
+
+interface ButtonProps {
+    buttonType?: ButtonTypes;
+    buttonTheme?: ButtonThemes;
+    buttonSize?: ButtonSizes;
+    text: string;
+    hasIcon?: boolean;
+    icon?: string;
+    class?: string;
+}
+
+const {
+    buttonType = ButtonTypes.SOLID,
+    buttonTheme = ButtonThemes.PRIMARY,
+    buttonSize = ButtonSizes.SMALL,
+    text,
+    hasIcon = false,
+    icon = null,
+    class: className = ""
+} = Astro.props as ButtonProps;
 ---
 
-<button class="btn">
-    <span>Explore My Writing</span>
-    <i class="iconoir-arrow-right"></i>
+<button class:list={[
+    "btn",
+    `btn__${buttonType}`,
+    `btn__${buttonTheme}`,
+    `btn--${buttonSize}`,
+    className
+]}>
+    <span>{text}</span>
+    {hasIcon && (
+        <i class={icon}></i>
+    )}
 </button>

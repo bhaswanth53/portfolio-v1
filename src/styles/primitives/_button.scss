@@ -1,3 +1,59 @@
 .btn {
-    @apply flex flex-row gap-2 items-center;
+    @apply flex flex-row gap-2 items-center font-label transition-[0.3s] cursor-pointer;
+
+    &__solid {
+        @apply border-2 border-solid;
+    }
+
+    &__ribbon {
+        @apply relative border-2 border-solid;
+        transform: translate(-5px, -5px);
+
+        &::after {
+            content: "";
+            @apply absolute box-content w-full h-full border-2 border-solid top-1 left-1 z-[-1] transition-[0.3s];
+        }
+
+        &.btn__primary {
+            &::after {
+                @apply border-dark-light;
+            }
+        }
+
+        &:hover {
+            transform: translate(-2px, -2px);
+
+            &::after {
+                @apply top-0 left-0 border-0;
+            }
+        }
+
+        &:active {
+            transform: translate(-1px, -1px);
+        }
+    }
+
+    &__primary {
+        @apply bg-dark-light text-light border-dark-light;
+
+        &:hover {
+            @apply bg-light text-dark-light;
+        }
+    }
+
+    &--xsmall {
+        @apply text-xs px-2 py-1 tracking-[0.5px];
+    }
+
+    &--small {
+        @apply text-sm px-3 py-2 font-semibold tracking-[0.5px];
+    }
+
+    &--medium {
+        @apply text-base px-4 py-3 font-semibold tracking-[0.5px];
+    }
+
+    &--large {
+        @apply text-base px-5 py-4 font-semibold tracking-[0.5px];
+    }
 }
