@@ -1,0 +1,25 @@
+---
+import Iconir from "../primitives/Iconir.astro";
+
+interface TraitCardProps {
+    icon: string;
+    title: string;
+    description: string;
+}
+
+const {
+    icon,
+    title,
+    description
+} = Astro.props as TraitCardProps;
+---
+
+<div class="traits__card">
+    <div class="traits__card--icon">
+        <Iconir name={icon} />
+    </div>
+    <div class="traits__card--body">
+        <p class="title">{title}</p>
+        <p class="desc">{description}</p>
+    </div>
+</div>

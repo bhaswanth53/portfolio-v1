@@ -1,0 +1,49 @@
+.about {
+    &__content {
+        @apply py-5 flex flex-row gap-4 items-center;
+
+        .image {
+            @apply w-[315px];
+        }
+
+        &--description {
+            @apply pl-5 flex flex-col gap-3 border-l border-solid border-dark-light;
+
+            p {
+                @apply text-base font-text;
+            }
+
+            .institute-link {
+                @apply bg-dark-light text-light p-1 font-label text-sm font-medium;
+            }
+
+            .traits {
+                @apply flex flex-row gap-4 items-center pt-7;
+
+                &__card {
+                    @apply flex flex-row gap-2 items-center;
+
+                    &:not(:first-child) {
+                        @apply border-l border-solid border-dark-light pl-4;
+                    }
+
+                    &--icon {
+                        @apply text-3xl text-light bg-dark-light w-10 h-10 flex items-center justify-center rounded-lg;
+                    }
+
+                    &--body {
+                        @apply flex flex-col gap-1;
+
+                        .title {
+                            @apply text-sm font-medium font-text;
+                        }
+
+                        .desc {
+                            @apply text-xs font-text;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

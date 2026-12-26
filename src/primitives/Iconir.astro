@@ -1,0 +1,16 @@
+---
+interface IconProps {
+    name: string;
+    class?: string;
+}
+
+const {
+    name,
+    class: className = ""
+} = Astro.props as IconProps;
+---
+
+<i class:list={[
+    name,
+    className
+]}></i>

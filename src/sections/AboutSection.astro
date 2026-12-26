@@ -1,0 +1,40 @@
+---
+import Section from "../primitives/Section.astro";
+import WorkspaceImage from "../images/workspace.png";
+import Iconir from "../primitives/Iconir.astro";
+import TraitCard from "../components/TraitCard.astro";
+---
+
+<Section class="about">
+    <h2 class="section__title">
+        <span class="section__title--label">01.</span>
+        <span>About Me</span>
+    </h2>
+    <div class="about__content">
+        <img src={WorkspaceImage.src} class="image" alt="Workspace Image" />
+        <div class="about__content--description">
+            <p>A full-stack developer with a love for fantasy and technology. To me, coding is magic, every program I write is a spell and every system is a an incantation that bring ideas to life. I enjoy crafting intuitive user interfaces and solid backends that work together seamlessly, turning complex problems into elegant solution.</p>
+            <p>After completing my B.Tech at <a href="https://nbkrist.org/" class="institute-link" target="_blank">N.B.K.R Institute of Science & Technology</a>, I stepped into the world beyond theory, joining freelance and full-time teams where I honed my craft. Each project became a new spell through master. Strengthening my skills through read challenges and real creations.</p>
+            
+            <div class="traits">
+                <TraitCard
+                    icon="iconoir-code"
+                    title="Full-Stack Development"
+                    description="Building end-to-end web applications"
+                />
+
+                <TraitCard
+                    icon="iconoir-apple-shortcuts"
+                    title="Problem Solving"
+                    description="Turning ideas into working solutions"
+                />
+
+                <TraitCard
+                    icon="iconoir-open-book"
+                    title="Continous Learning"
+                    description="Exploring, building & improving"
+                />
+            </div>
+        </div>
+    </div>
+</Section>

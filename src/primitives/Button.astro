@@ -1,5 +1,5 @@
 ---
-import type { string } from "astro:schema";
+import Iconir from "./Iconir.astro";
 
 export enum ButtonTypes {
     RIBBON = "ribbon",
@@ -49,6 +49,6 @@ const {
 ]}>
     <span>{text}</span>
     {hasIcon && (
-        <i class={icon}></i>
+        <Iconir name={icon}></Iconir>
     )}
 </button>

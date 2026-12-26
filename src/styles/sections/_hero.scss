@@ -1,22 +1,43 @@
-.hero {
-    @apply min-h-[60dvh];
+@use "../utils" as utils;
 
+.hero {
     .container {
-        @apply flex items-center justify-center min-h-[60dvh];
+        @apply flex items-center justify-center pt-28 pb-28;
     }
 
     &__content {
-        @apply w-full flex flex-col gap-4 justify-center items-center;
+        @apply w-full flex flex-col gap-4 justify-center items-center relative isolate;
+
+        &::before {
+            @apply absolute inset-0 pointer-events-none z-[-1];
+            content: "";
+            background-image: radial-gradient(
+                circle,
+                utils.dark_light_rgba(0.1) 1px,
+                transparent 1px
+            );
+            background-size: 20px 20px;
+
+            mask-image: radial-gradient(
+                ellipse at center,
+                utils.$darkLightHex 20%,
+                transparent 75%
+            );
+        }
+
+        .logo {
+            @apply w-48;
+        }
 
         .label {
             @apply text-dark-light text-center text-sm font-label;
         }
 
-        h2 {
+        .name {
             @apply text-dark text-center text-7xl font-heading font-semibold;
         }
 
-        h3 {
+        .tagline {
             @apply text-dark-light text-center text-4xl font-heading;
         }
 

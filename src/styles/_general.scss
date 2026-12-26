@@ -9,4 +9,12 @@ body {
     .container {
         @apply w-[85%] h-full max-w-[1320px] border-l border-r border-dotted border-dark-light p-9;
     }
+
+    &__title {
+        @apply text-dark-light font-heading text-3xl;
+
+        &--label {
+            @apply font-label;
+        }
+    }
 }
