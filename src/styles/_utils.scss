@@ -1,6 +1,7 @@
 $darkHex: #0A0C09;
 $darkLightHex: #1B1F1A;
 $lightHex: #EAECF0;
+$dark100Hex: #BFC9D1;
 
 @function dark_rgba($opacity: 1) {
     @return rgba(10, 12, 9, $opacity);

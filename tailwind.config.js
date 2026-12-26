@@ -8,7 +8,8 @@ export default {
       transparent: "transparent",
       dark: {
         DEFAULT: "#0A0C09",
-        light: "#1B1F1A"
+        light: "#1B1F1A",
+        xlight: "#BFC9D1"
       },
       light: {
         DEFAULT: "#EAECF0",

@@ -1,15 +1,25 @@
 ---
 interface SectionProps {
-    class?: string
+    class?: string;
+    title?: string;
+    label?: string;
 }
 
 const {
-    class: className = ""
+    class: className = "",
+    title = "",
+    label = ""
 } = Astro.props as SectionProps;
 ---
 
 <section class:list={["section", className]}>
     <div class="container">
+        {title != "" && (
+            <h2 class="section__title">
+                {label != "" && <span class="section__title--label">{label}</span>}
+                <span>{title}</span>
+            </h2>
+        )}
         <slot/>
     </div>
 </section>
