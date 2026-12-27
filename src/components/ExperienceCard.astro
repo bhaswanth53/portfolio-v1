@@ -1,0 +1,36 @@
+---
+interface ExperienceCardProps {
+    from: string;
+    to: string;
+    company: string;
+    role: string;
+    responsibilities: string[];
+}
+
+const {
+    from,
+    to,
+    company,
+    role,
+    responsibilities
+} = Astro.props as ExperienceCardProps;
+---
+
+<div class="experience__card">
+    <div class="tenure__parent">
+        <div class="tenure">{from} - {to}</div>
+    </div>
+
+    <div class="company">
+        <p class="company__name">{company}</p>
+        <p class="company__role">{role}</p>
+    </div>
+
+    <div class="responsibilities">
+        <ul>
+            {responsibilities.map((item) => (
+                <li>{item}</li>
+            ))}
+        </ul>
+    </div>
+</div>

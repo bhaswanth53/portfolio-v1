@@ -1,0 +1,45 @@
+[
+    {
+        "from": "2024",
+        "to": "Present",
+        "company": "Mobile Programming",
+        "role": "Software Developer",
+        "responsibilities": [
+            "Build modern, high-performance, and maintainable applications for both client and internal projects.",
+            "Work across a diverse set of technologies and frameworks including Javascript, Node.js, and React."
+        ]
+    },
+    {
+        "from": "2022",
+        "to": "2024",
+        "company": "Cloudbloom Systems",
+        "role": "Software Developer",
+        "responsibilities": [
+            "Write modern, performant, maintainable code for a diverse array of client and internal projects.",
+            "Work with a variety of technologies such as Laravel, Node JS, React & PostgreSQL.",
+            "Maintain development and deployment of project codes regularly.",
+            "Monitor regular code checks and bug fixes."
+        ]
+    },
+    {
+        "from": "2021",
+        "to": "2022",
+        "company": "Feedfront",
+        "role": "Full Stack Developer",
+        "responsibilities": [
+            "Craft modern, high-performance code, spells designed to be clean, maintainable and resilient.",
+            "Work across multiple technologies such as PHP, Laravel, Javascript, Vue & MySQL.",
+            "Maintain and deploy projects regularly, watching over systems through careful checks, refinements, and timely bug fixes."
+        ]
+    },
+    {
+        "from": "2018",
+        "to": "2020",
+        "company": "Projexino Solutions",
+        "role": "Full Stack Developer",
+        "responsibilities": [
+            "Craft clean, high-performance code for a variety of client and internal applications.",
+            "Work comfortably across multiple technologies and frameworks such as PHP, Laravel, Javascript, React & Vue."
+        ]
+    }
+]
