@@ -1,0 +1,43 @@
+.skills {
+    &__content {
+        @apply grid grid-cols-2 gap-6;
+    }
+
+    &__group {
+        @apply p-4 border border-solid border-dark-light;
+
+        &--header {
+            @apply flex flex-col gap-1 border-l-8 border-solid border-dark-light pl-3;
+
+            .name {
+                @apply text-2xl font-heading text-dark-light;
+            }
+
+            .label {
+                @apply text-base font-text tracking-[0.5px] text-dark-light font-normal;
+            }
+        }
+
+        &--body {
+            @apply pt-6 grid grid-cols-2 gap-2;
+
+            .skill {
+                &__card {
+                    @apply flex flex-row p-2 gap-3 bg-dark-xlight items-center;
+
+                    &--icon {
+                        @apply w-8 h-8 rounded bg-dark-light text-light text-sm font-semibold font-text flex items-center justify-center;
+                    }
+
+                    &--name {
+                        @apply flex-grow text-sm font-text text-dark-light;
+                    }
+
+                    &--level {
+                        @apply py-[2px] px-1 border border-solid border-dark-light text-[10px] tracking-[1px] font-label uppercase font-semibold;
+                    }
+                }
+            }
+        }
+    }
+}

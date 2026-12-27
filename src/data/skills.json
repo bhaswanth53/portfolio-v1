@@ -1,0 +1,112 @@
+[
+    {
+        "name": "Core Skills",
+        "label": "The foundation tools I work with daily",
+        "skills": [
+            {
+                "name": "HTML",
+                "level": "Expert"
+            },
+            {
+                "name": "CSS",
+                "level": "Expert"
+            },
+            {
+                "name": "Javascript",
+                "level": "Expert"
+            },
+            {
+                "name": "PHP",
+                "level": "Expert"
+            },
+            {
+                "name": "Typescript",
+                "level": "Intermediate"
+            },
+            {
+                "name": "SQL",
+                "level": "Intermediate"
+            }
+        ]
+    },
+    {
+        "name": "Frameworks & Runtimes",
+        "label": "Frameworks, Libraries & Runtimes I build with",
+        "skills": [
+            {
+                "name": "Laravel",
+                "level": "Expert"
+            },
+            {
+                "name": "React JS",
+                "level": "Expert"
+            },
+            {
+                "name": "Node JS",
+                "level": "Intermediate"
+            },
+            {
+                "name": "Vue JS",
+                "level": "Intermediate"
+            },
+            {
+                "name": "Adonis JS",
+                "level": "Beginner"
+            }
+        ]
+    },
+    {
+        "name": "Databases",
+        "label": "Database & Caching tools I've worked with",
+        "skills": [
+            {
+                "name": "MySQL",
+                "level": "Intermediate"
+            },
+            {
+                "name": "PostgreSQL",
+                "level": "Intermediate"
+            },
+            {
+                "name": "Redis",
+                "level": "Intermediate"
+            }
+        ]
+    },
+    {
+        "name": "Currently Learning",
+        "label": "Technologies I am actively exploring",
+        "skills": [
+            {
+                "name": "C Language",
+                "level": "Beginner"
+            }
+        ]
+    },
+    {
+        "name": "Other Skills I'm Familiar With",
+        "label": "Skills I've learned, but not used anywhere",
+        "skills": [
+            {
+                "name": "Java",
+                "level": "Beginner"
+            },
+            {
+                "name": "NIM",
+                "level": "Beginner"
+            },
+            {
+                "name": "Wordpress",
+                "level": "Intermediate"
+            },
+            {
+                "name": "Python",
+                "level": "Intermediate"
+            },
+            {
+                "name": "C3 Language",
+                "level": "Beginner"
+            }
+        ]
+    }
+]

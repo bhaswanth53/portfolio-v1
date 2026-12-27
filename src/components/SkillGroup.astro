@@ -1,0 +1,35 @@
+---
+interface Skill {
+    name: string;
+    level: string;
+}
+
+interface SkillGroupProps {
+    name: string;
+    label: string;
+    skills: Skill[]
+}
+
+const {
+    name,
+    label,
+    skills
+} = Astro.props as SkillGroupProps;
+---
+
+<div class="skills__group">
+    <div class="skills__group--header">
+        <p class="name">{name}</p>
+        <p class="label">{label}</p>
+    </div>
+
+    <div class="skills__group--body">
+        {skills.map((skill) => (
+            <div class="skill__card">
+                <div class="skill__card--icon">{skill.name.charAt(0)}</div>
+                <p class="skill__card--name">{skill.name}</p>
+                <span class="skill__card--level">{skill.level}</span>
+            </div>
+        ))}
+    </div>
+</div>

@@ -9,7 +9,7 @@ export default {
       dark: {
         DEFAULT: "#0A0C09",
         light: "#1B1F1A",
-        xlight: "#BFC9D1"
+        xlight: "#dadfe8"
       },
       light: {
         DEFAULT: "#EAECF0",

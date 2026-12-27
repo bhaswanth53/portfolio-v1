@@ -1,0 +1,13 @@
+---
+import Section from "../primitives/Section.astro";
+import SkillGroup from "../components/SkillGroup.astro";
+import skills from "../data/skills.json";
+---
+
+<Section class="skills" label="03." title="My Skillset">
+    <div class="skills__content">
+        {skills.map((group) => (
+            <SkillGroup {...group} />
+        ))}
+    </div>
+</Section>
