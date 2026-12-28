@@ -4,7 +4,8 @@ import Iconir from "./Iconir.astro";
 export enum ButtonTypes {
     RIBBON = "ribbon",
     SOLID = "solid",
-    LAYERED = "layered"
+    LAYERED = "layered",
+    LINK = "link"
 }
 
 export enum ButtonThemes {
@@ -38,9 +39,11 @@ const {
     icon = null,
     class: className = ""
 } = Astro.props as ButtonProps;
+
+const Tag = buttonType === ButtonTypes.LINK ? "a" : "button";
 ---
 
-<button class:list={[
+<Tag class:list={[
     "btn",
     `btn__${buttonType}`,
     `btn__${buttonTheme}`,
@@ -51,4 +54,4 @@ const {
     {hasIcon && (
         <Iconir name={icon}></Iconir>
     )}
-</button>
+</Tag>

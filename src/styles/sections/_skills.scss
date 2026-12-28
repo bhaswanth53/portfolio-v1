@@ -26,7 +26,7 @@
                     @apply flex flex-row p-2 gap-3 bg-dark-xlight items-center;
 
                     &--icon {
-                        @apply w-8 h-8 rounded bg-dark-light text-light text-sm font-semibold font-text flex items-center justify-center;
+                        @apply w-8 h-8 rounded bg-dark-light text-light text-sm font-semibold font-text flex items-center justify-center flex-shrink-0;
                     }
 
                     &--name {

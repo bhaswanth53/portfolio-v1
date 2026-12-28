@@ -1,0 +1,108 @@
+[
+    {
+        "title": "Recruitment AI",
+        "description": "Recruitment AI is an AI-assisted recruitment portal designed to streamline the technical interview process. It automated candidate evaluation by handling interviews and intelligently assessing answers, significantly reducing manual workload for HR teams and technical panels.",
+        "technologies": [
+            "Node JS",
+            "MySQL"
+        ],
+        "link": "",
+        "status": "Live"
+    },
+    {
+        "title": "Gamma Telecom",
+        "description": "Gamma Telecom is a UK-based B2B network service provider offering communication and connectivity solutions to businesses.",
+        "technologies": [
+            "Java",
+            "SpringBoot",
+            "JSP",
+            "Javascript"
+        ],
+        "link": "",
+        "status": "Live"
+    },
+    {
+        "title": "Cygnus",
+        "description": "Cygnus is an AI-powered e-learning platform designed to assist trainers in preparing content, conducting assessments, and managing training workflows through intelligent automation.",
+        "technologies": [
+            "Node JS",
+            "React JS",
+            "PostgreSQL",
+            "Tailwind CSS"
+        ],
+        "link": "",
+        "status": "Released"
+    },
+    {
+        "title": "V Cinema",
+        "description": "V Cinema is an IMDB style platform focused on Tollywood, providing movie details, gossip, news, ratings, and more.",
+        "technologies": [
+            "Laravel",
+            "PostgreSQL",
+            "Angular JS",
+            "Bootstrap"
+        ],
+        "link": "",
+        "status": "Live"
+    },
+    {
+        "title": "Sentisprint Feedback Analysis",
+        "description": "Sentisprint is an AI-powered feedback analysis platform designed for businesses to gather customer feedback across multiple channels such as Email, SMS, Web, and Voice call through campaigns. It leverages sentiment analysis to extract actionable insights from the collected responses, helping organizations make informed decisions based on real user opinions.",
+        "technologies": [
+            "Laravel",
+            "MySQL",
+            "Bootstrap",
+            "Vue JS",
+            "Twillio",
+            "Tellephant",
+            "Amazon SES"
+        ],
+        "link": "",
+        "status": "Released"
+    },
+    {
+        "title": "Sentisprint Call Assistant",
+        "description": "Sentisprint call assistant is a voice based support platform that enables businesses to manage both incoming and outgoing calls from customers. It allows seamless logging of complaints, suggestions, and feedback. Which are later analyzed to improve customer service and operational efficiency.",
+        "technologies": [
+            "Laravel",
+            "MySQL",
+            "Vue JS",
+            "Bootstrap",
+            "Twillio"
+        ],
+        "link": "",
+        "status": "Released"
+    },
+    {
+        "title": "Sentisprint Master Control",
+        "description": "Sentisprint master control is an internal admin platform designed to centralize the management of authorizations, permissions, and critical data across both the call assistant and feedback analysys systems. It ensures streamlined control over user roles, data access, and operational configurations across applications.",
+        "technologies": [
+            "Laravel",
+            "MySQL",
+            "Vue JS",
+            "Bootstrap"
+        ],
+        "link": "",
+        "status": "Released"
+    },
+    {
+        "title": "Universal Summits",
+        "description": "Universal summits is a global platform designed for hosting and managing community events. It helps organizers create, manage, and promote events happening across different countries, all from one centralized system.",
+        "technologies": [
+            "Laravel",
+            "MySQL",
+            "UIKit3"
+        ],
+        "link": "",
+        "status": "Released"
+    },
+    {
+        "title": "Lunaris",
+        "description": "Lunaris is a minimal, plain PHP web framework built from scratch.",
+        "technologies": [
+            "PHP"
+        ],
+        "link": "",
+        "status": "Active Development"
+    }
+]

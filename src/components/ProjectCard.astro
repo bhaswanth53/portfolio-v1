@@ -1,0 +1,51 @@
+---
+import Button, { ButtonSizes, ButtonTypes } from "../primitives/Button.astro";
+
+interface ProjectCardProps {
+    id: number;
+    title: string;
+    description: string;
+    technologies: string[];
+    link?: string;
+    status?: string;
+}
+
+const {
+    id,
+    title,
+    description,
+    technologies,
+    link = "",
+    status = ""
+} = Astro.props as ProjectCardProps;
+
+const truncate = (text: string, limit = 121) => {
+    return text.length > limit ? text.slice(0, limit) + "..." : text;
+}
+---
+
+<div class="projects__card">
+    <div class="projects__card--header">
+        <span class="label">0{id}</span>
+        <p class="title">{title}</p>
+    </div>
+
+    <div class="projects__card--body">
+        <p class="description">{truncate(description)}</p>
+
+        <div class="stack">
+            {technologies.map((item) => (
+                <span>{item}</span>
+            ))}
+        </div>
+
+        <Button
+            class="view"
+            text="View Project"
+            hasIcon={true}
+            icon="iconoir-arrow-right"
+            buttonType={ButtonTypes.LINK}
+            buttonSize={ButtonSizes.XSMALL}
+        />
+    </div>
+</div>

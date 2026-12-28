@@ -1,0 +1,16 @@
+---
+import Section from "../primitives/Section.astro"
+import projects from "../data/projects.json";
+import ProjectCard from "../components/ProjectCard.astro";
+---
+
+<Section class="projects" label="04." title="Projects">
+    <div class="projects__content">
+        {projects.map((project, i) => (
+            <ProjectCard 
+                id={i+1}
+                {...project} 
+            />
+        ))}
+    </div>
+</Section>

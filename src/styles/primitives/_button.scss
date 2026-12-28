@@ -1,6 +1,6 @@
 .btn {
     @apply flex flex-row gap-2 items-center font-label transition-[0.3s] cursor-pointer;
-
+    
     &__solid {
         @apply border-2 border-solid;
     }
@@ -34,15 +34,25 @@
     }
 
     &__primary {
-        @apply bg-dark-light text-light border-dark-light;
+        &:not(.btn__link) {
+            @apply bg-dark-light text-light border-dark-light;
 
-        &:hover {
-            @apply bg-light text-dark-light;
+            &:hover {
+                @apply bg-light text-dark-light;
+            }
+        }
+
+        &.btn__link {
+            @apply text-dark-light;
         }
     }
 
     &--xsmall {
-        @apply text-xs px-2 py-1 tracking-[0.5px];
+        @apply text-xs tracking-[0.5px];
+
+        &:not(.btn__link) {
+            @apply px-2 py-1;
+        }
     }
 
     &--small {
@@ -55,5 +65,11 @@
 
     &--large {
         @apply text-base px-5 py-4 font-semibold tracking-[0.5px];
+    }
+
+    &:hover {
+        .icon {
+            @apply translate-x-[5px];
+        }
     }
 }

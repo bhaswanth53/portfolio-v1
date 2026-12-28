@@ -1,0 +1,41 @@
+.projects {
+    &__content {
+        @apply grid grid-cols-3 gap-3;
+    }
+
+    &__card {
+        @apply p-5 border border-solid border-dark-light flex flex-col h-full transition-[0.3s];
+
+        &--header {
+            @apply flex flex-col gap-0 border-l-4 border-solid border-dark-light pl-4;
+
+            .label {
+                @apply font-label text-sm text-dark-light font-semibold tracking-[0.5px];
+            }
+
+            .title {
+                @apply font-heading text-lg text-dark-light tracking-[0.5px];
+            }
+        }
+
+        &--body {
+            @apply flex flex-col gap-1 pt-5 flex-1;
+
+            .description {
+                @apply text-sm font-text text-dark-light tracking-[0.5px] flex-1;
+            }
+
+            .stack {
+                @apply pt-4 flex flex-row flex-wrap gap-2;
+
+                span {
+                    @apply py-[2px] px-2 text-[10px] font-semibold uppercase tracking-[0.3px] font-label border border-solid border-dark-light rounded-sm;
+                }
+            }
+
+            .view {
+                @apply mt-6 font-semibold tracking-[0.5px] transition-[0.3s];
+            }
+        }
+    }
+}
