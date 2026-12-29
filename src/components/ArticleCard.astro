@@ -1,0 +1,53 @@
+---
+import Button, { ButtonSizes, ButtonTypes } from "../primitives/Button.astro";
+
+interface ArticleCardProps {
+    title: string;
+    description: string;
+    publish_date: string;
+    read_time: number;
+    banner_image?: string;
+    tags: string[]
+}
+
+const {
+    title,
+    description,
+    publish_date,
+    read_time,
+    banner_image = "",
+    tags
+} = Astro.props as ArticleCardProps;
+---
+
+<div class="articles__card">
+    <div class="articles__card--body">
+        <div class="stats">
+            <span>{publish_date}</span>
+            <span class="dot"></span>
+            <span>{read_time} MIN READ</span>
+        </div>
+        <h2 class="title">{title}</h2>
+        <p class="description">{description}</p>
+
+        <div class="articles__card--footer">
+            <div class="tags">
+                {tags.map((tag) => <span>{tag}</span>)}
+            </div>
+
+            <Button
+                class="view"
+                text=""
+                hasIcon={true}
+                icon="iconoir-arrow-right"
+                buttonType={ButtonTypes.LINK}
+                buttonSize={ButtonSizes.XSMALL}
+            />
+        </div>
+    </div>
+    {banner_image !== "" && (
+        <div class="articles__card--media">
+            <img src={banner_image} alt={title} />
+        </div>
+    )}
+</div>

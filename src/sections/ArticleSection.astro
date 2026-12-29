@@ -1,0 +1,23 @@
+---
+import Section from "../primitives/Section.astro"
+import articles from "../data/articles.json";
+import ArticleCard from "../components/ArticleCard.astro";
+import Button, { ButtonSizes, ButtonTypes } from "../primitives/Button.astro";
+---
+
+<Section class="articles" label="05." title="Articles">
+    <div class="articles__content">
+        {articles.map((article) => (
+            <ArticleCard {...article} />
+        ))}
+
+        <Button
+            class="view-all"
+            text="View All Articles"
+            hasIcon={true}
+            icon="iconoir-arrow-right"
+            buttonType={ButtonTypes.LINK}
+            buttonSize={ButtonSizes.MEDIUM}
+        />
+    </div>
+</Section>

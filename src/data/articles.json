@@ -1,0 +1,38 @@
+[
+    {
+        "title": "I've Vibe Coded My Own Level Up Fitness App From Scratch",
+        "description": "A behind-the-scenes look at beyond, a local-first fitness app inspired by level-up system, and the choices I made along the way.",
+        "publish_date": "DEC 20, 2026",
+        "read_time": 8,
+        "banner_image": "/images/js.png",
+        "tags": [
+            "Development",
+            "Mobile",
+            "Product"
+        ]
+    },
+    {
+        "title": "Choosing a Systems Language: Why I'm Sticking With Nim",
+        "description": "My thoughts on C, Zig and Nim, what I learned from experimenting with them, and why Nim is the right fit for my current goals.",
+        "publish_date": "DEC 14, 2026",
+        "read_time": 6,
+        "banner_image": "",
+        "tags": [
+            "Programming",
+            "Nim",
+            "Systems"
+        ]
+    },
+    {
+        "title": "Designing a Secure Authentication System",
+        "description": "A practical guide to building a reliable and secure authentication system module for self hosted applications, with a focus on security, simplicity and long term use.",
+        "publish_date": "DEC 05, 2026",
+        "read_time": 7,
+        "banner_image": "/images/zig.jpg",
+        "tags": [
+            "Security",
+            "Authentication",
+            "Web"
+        ]
+    }
+]
