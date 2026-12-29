@@ -1,8 +1,8 @@
 .btn {
-    @apply flex flex-row gap-2 items-center font-label transition-[0.3s] cursor-pointer;
+    @apply flex flex-row gap-2 items-center font-label transition-[0.3s] cursor-pointer w-fit;
     
     &__solid {
-        @apply border-2 border-solid;
+        @apply border border-solid;
     }
 
     &__ribbon {
@@ -45,6 +45,10 @@
         &.btn__link {
             @apply text-dark-light;
         }
+    }
+
+    &__secondary {
+        @apply text-dark-light border-dark-light;
     }
 
     &--xsmall {

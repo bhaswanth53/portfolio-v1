@@ -1,0 +1,76 @@
+.contact {
+    &__content {
+        @apply grid grid-cols-2 gap-5;
+    }
+
+    &__card {
+        &--info {
+            @apply flex flex-col gap-6;
+
+            &--head {
+                @apply flex flex-col gap-4 relative pl-6;
+
+                &::before {
+                    content: "";
+                    @apply absolute left-0 top-0 w-2 h-16 bg-dark-light;
+                }
+
+                .heading {
+                    @apply text-5xl font-heading text-dark-light;
+                }
+
+                .text {
+                    @apply text-lg font-text text-dark-light;
+                }
+            }
+
+            &--availability {
+                @apply p-4 border border-solid border-dark-light flex flex-row gap-3 items-center;
+
+                .label {
+                    @apply flex flex-row gap-2 px-5 items-center text-xs font-text uppercase tracking-[0.5px] font-semibold;
+
+                    .icon {
+                        @apply text-2xl;
+                    }
+                }
+
+                .text {
+                    @apply pl-6 border-l border-solid border-dark-light text-xs font-label font-semibold tracking-[0.5px] leading-5;
+                }
+            }
+        }
+
+        &--links {
+            @apply border-l border-solid border-dark-light pl-5 flex flex-col gap-6;
+
+            .label {
+                @apply flex flex-row items-center gap-2;
+
+                .text{
+                    @apply text-xs font-text uppercase text-dark-light tracking-[0.5px] flex-shrink-0 font-bold;
+                }
+
+                .line {
+                    @apply w-full h-[2px] bg-dark-light;
+                }
+            }
+
+            .email {
+                @apply flex flex-row gap-4 border border-solid border-dark-light items-center mt-5;
+
+                .symbol {
+                    @apply p-2 bg-dark-light text-light text-2xl w-12 h-12 flex items-center justify-center;
+                }
+
+                .text {
+                    @apply text-xl font-text font-bold text-dark-light text-center flex-grow tracking-[0.5px];
+                }
+
+                &__buttons {
+                    @apply pt-6 flex flex-row gap-4;
+                }
+            }
+        }
+    }
+}

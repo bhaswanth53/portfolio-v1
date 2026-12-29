@@ -1,0 +1,71 @@
+---
+import Iconir from "../primitives/Iconir.astro"
+import Section from "../primitives/Section.astro"
+import Button, { ButtonIconAlign, ButtonSizes, ButtonTags, ButtonTypes } from "../primitives/Button.astro"
+import { ButtonThemes } from "../primitives/Button.astro"
+---
+
+<Section class="contact" label="06." title="Contact">
+    <div class="contact__content">
+        <div class="contact__card--info">
+            <div class="contact__card--info--head">
+                <h2 class="heading">Get In Touch</h2>
+                <p class="text">Have a project, idea, or question? I'd love to hear from you. Whether it's collaboration, feedback, or just a good tech conversation.</p>
+            </div>
+
+            <div class="contact__card--info--availability">
+                <span class="label">
+                    <Iconir name="iconoir-info-circle" />
+                    AVAILABILITY
+                </span>
+                <p class="text">I'm not currently looking for new opportunities, but I'm always happy to answer questions or have a chat.</p>
+            </div>
+        </div>
+
+        <div class="contact__card--links">
+            <div>
+                <p class="label">
+                    <span class="text">REACH ME AT</span>
+                    <span class="line"></span>
+                </p>
+
+                <div class="email">
+                    <span class="symbol"><Iconir name="iconoir-mail" /></span>
+                    <span class="text">talkto.bhaswanth@gmail.com</span>
+                </div>
+
+                <div class="email__buttons">
+                    <Button
+                        class="send"
+                        text="Send an email"
+                        hasIcon={true}
+                        icon="iconoir-arrow-right"
+                        buttonType={ButtonTypes.SOLID}
+                        buttonTheme={ButtonThemes.PRIMARY}
+                        buttonSize={ButtonSizes.SMALL}
+                        tag={ButtonTags.A}
+                        href="mailto:talkto.bhaswanth@gmail.com"
+                    />
+
+                    <Button
+                        class="copy"
+                        text="Copy email"
+                        hasIcon={true}
+                        icon="iconoir-copy"
+                        buttonType={ButtonTypes.SOLID}
+                        buttonTheme={ButtonThemes.SECONDARY}
+                        buttonSize={ButtonSizes.SMALL}
+                        iconAlign={ButtonIconAlign.LEFT}
+                    />
+                </div>
+            </div>
+
+            <div>
+                <p class="label">
+                    <span class="text">OR FIND ME ON</span>
+                    <span class="line"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</Section>

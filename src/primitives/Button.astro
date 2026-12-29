@@ -4,6 +4,7 @@ import Iconir from "./Iconir.astro";
 export enum ButtonTypes {
     RIBBON = "ribbon",
     SOLID = "solid",
+    BORDERED = "bordered",
     LAYERED = "layered",
     LINK = "link"
 }
@@ -20,6 +21,16 @@ export enum ButtonSizes {
     LARGE = "large"
 }
 
+export enum ButtonTags {
+    A = "a",
+    BUTTON = "button"
+}
+
+export enum ButtonIconAlign {
+    LEFT = "left",
+    RIGHT = "right"
+}
+
 interface ButtonProps {
     buttonType?: ButtonTypes;
     buttonTheme?: ButtonThemes;
@@ -28,6 +39,10 @@ interface ButtonProps {
     hasIcon?: boolean;
     icon?: string;
     class?: string;
+    tag?: ButtonTags;
+    href?: string;
+    target?: string;
+    iconAlign?: ButtonIconAlign;
 }
 
 const {
@@ -37,10 +52,13 @@ const {
     text,
     hasIcon = false,
     icon = null,
-    class: className = ""
+    class: className = "",
+    tag: Tag = ButtonTags.BUTTON,
+    href,
+    target,
+    iconAlign = ButtonIconAlign.RIGHT
 } = Astro.props as ButtonProps;
 
-const Tag = buttonType === ButtonTypes.LINK ? "a" : "button";
 ---
 
 <Tag class:list={[
@@ -49,9 +67,17 @@ const Tag = buttonType === ButtonTypes.LINK ? "a" : "button";
     `btn__${buttonTheme}`,
     `btn--${buttonSize}`,
     className
-]}>
+]}
+    href={href}
+    target={target}
+>
+    {(hasIcon && iconAlign === ButtonIconAlign.LEFT) && (
+        <Iconir name={icon}></Iconir>
+    )}
+
     <span>{text}</span>
-    {hasIcon && (
+    
+    {(hasIcon && iconAlign === ButtonIconAlign.RIGHT) && (
         <Iconir name={icon}></Iconir>
     )}
 </Tag>

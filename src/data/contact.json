@@ -1,0 +1,13 @@
+{
+    "title": "Get In Touch",
+    "text": "Have a project, idea, or question? I'd love to hear from you. Whether it's collaboration, feedback, or just a good tech conversation.",
+    "availability": {
+        "status": false,
+        "text": "I'm not currently looking for new opportunities, but I'm always happy to answer questions or have a chat."
+    },
+    "email": "talkto.bhaswanth@gmail.com",
+    "github": "https://github.com/bhaswanth53",
+    "codeberg": "https://codeberg.org/bhaswanth",
+    "medium": "https://medium.com/bhaswanth53",
+    "mastodon": "https://mastodon.social/@bhaswanthc"
+}
