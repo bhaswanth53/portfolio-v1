@@ -71,6 +71,18 @@
                     @apply pt-6 flex flex-row gap-4;
                 }
             }
+
+            .social {
+                @apply mt-5 w-full border-collapse border border-solid border-dark-light;
+
+                td {
+                    @apply border border-solid border-dark-light py-1 px-2 text-center align-middle;
+                }
+
+                &__logo {
+                    @apply text-2xl;
+                }
+            }
         }
     }
 }
