@@ -1,13 +1,17 @@
+@use "./utils" as utils;
+
 html,
 body {
     @apply m-0 w-full min-h-full bg-light;
 }
 
 .section {
-    @apply w-full border-t border-dotted border-dark-light border-dark-light flex items-center justify-center;
+    @apply w-full border-t border-solid flex items-center justify-center;
+    border-color: utils.dark_light_rgba(0.3);
 
     .container {
-        @apply w-[85%] h-full max-w-[1320px] border-l border-r border-dotted border-dark-light p-9;
+        @apply w-[85%] h-full max-w-[1320px] border-l border-r border-solid p-9;
+        border-color: utils.dark_light_rgba(0.3);
     }
 
     &__title {

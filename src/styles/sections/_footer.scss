@@ -1,0 +1,18 @@
+@use "../utils" as utils;
+
+.footer {
+    @apply p-4 border-t border-solid;
+    border-color: utils.dark_light_rgba(0.3);
+    
+    &__text {
+        @apply font-label text-sm tracking-[0.5px] text-center flex flex-row gap-2 items-center justify-center;
+
+        .icon {
+            @apply text-base;
+        }
+
+        span {
+            @apply font-text font-semibold tracking-[0.5px];
+        }
+    }
+}
