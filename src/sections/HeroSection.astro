@@ -1,12 +1,11 @@
 ---
 import Section from "../primitives/Section.astro";
 import Button, { ButtonSizes, ButtonTags, ButtonThemes, ButtonTypes } from "../primitives/Button.astro";
-import LogoImage from "../images/logo.png";
 ---
 
 <Section class="hero">
     <div class="hero__content">
-        <img src={LogoImage.src} class="logo" alt="Bhaswanth Chiruthanuru" />
+        <img src="/images/logo.png" class="logo" alt="Bhaswanth Chiruthanuru" />
         <span class="label">
             <span class="line"></span>
             <span class="text">Hi, my name is</span>
@@ -19,8 +18,7 @@ import LogoImage from "../images/logo.png";
             <Button
                 class="explore"
                 text="View Projects"
-                hasIcon={true}
-                icon="iconoir-arrow-right"
+                rightIcon="iconoir-arrow-right"
                 buttonType={ButtonTypes.RIBBON}
                 buttonSize={ButtonSizes.MEDIUM}
                 tag={ButtonTags.A}
@@ -30,8 +28,7 @@ import LogoImage from "../images/logo.png";
             <Button
                 class="explore"
                 text="Explore My Writing"
-                hasIcon={true}
-                icon="iconoir-arrow-right"
+                rightIcon="iconoir-arrow-right"
                 buttonType={ButtonTypes.SOLID}
                 buttonTheme={ButtonThemes.SECONDARY}
                 buttonSize={ButtonSizes.MEDIUM}

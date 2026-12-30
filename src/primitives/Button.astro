@@ -26,23 +26,17 @@ export enum ButtonTags {
     BUTTON = "button"
 }
 
-export enum ButtonIconAlign {
-    LEFT = "left",
-    RIGHT = "right"
-}
-
 interface ButtonProps {
     buttonType?: ButtonTypes;
     buttonTheme?: ButtonThemes;
     buttonSize?: ButtonSizes;
     text: string;
-    hasIcon?: boolean;
-    icon?: string;
+    leftIcon?: string;
+    rightIcon?: string;
     class?: string;
     tag?: ButtonTags;
     href?: string;
     target?: string;
-    iconAlign?: ButtonIconAlign;
 }
 
 const {
@@ -50,13 +44,12 @@ const {
     buttonTheme = ButtonThemes.PRIMARY,
     buttonSize = ButtonSizes.SMALL,
     text,
-    hasIcon = false,
-    icon = null,
+    leftIcon,
+    rightIcon,
     class: className = "",
     tag: Tag = ButtonTags.BUTTON,
     href,
-    target,
-    iconAlign = ButtonIconAlign.RIGHT
+    target
 } = Astro.props as ButtonProps;
 
 ---
@@ -71,13 +64,13 @@ const {
     href={href}
     target={target}
 >
-    {(hasIcon && iconAlign === ButtonIconAlign.LEFT) && (
-        <Iconir name={icon}></Iconir>
+    {leftIcon && (
+        <Iconir name={leftIcon} class="btn__icon--left"></Iconir>
     )}
 
     <span>{text}</span>
     
-    {(hasIcon && iconAlign === ButtonIconAlign.RIGHT) && (
-        <Iconir name={icon}></Iconir>
+    {rightIcon && (
+        <Iconir name={rightIcon} class="btn__icon--right"></Iconir>
     )}
 </Tag>

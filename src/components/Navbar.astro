@@ -1,0 +1,22 @@
+---
+import nav from "../data/nav.json";
+---
+
+<nav class="navbar">
+    <div class="container">
+        <div class="navbar__content">
+            <div class="navbar__content--logo">
+                <img src="/images/logo.png" alt="Bhaswanth Chiruthanuru" />
+                <span>Bhaswanth Chiruthanuru</span>
+            </div>
+
+            <div class="navbar__content--menus">
+                <ul class="menu">
+                    {nav.menus.map((menu) => (
+                        <li><a class="menu__item" href={menu.link}>{menu.label}</a></li>
+                    ))}
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>

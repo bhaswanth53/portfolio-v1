@@ -1,0 +1,26 @@
+{
+    "logo": "/images/logo.png",
+    "name": "Bhaswanth Chiruthanuru",
+    "menus": [
+        {
+            "label": "Home",
+            "link": "/"
+        },
+        {
+            "label": "Experience",
+            "link": "#experience"
+        },
+        {
+            "label": "Skills",
+            "link": "#skills"
+        },
+        {
+            "label": "Projects",
+            "link": "#projects"
+        },
+        {
+            "label": "Contact",
+            "link": "#contact"
+        }
+    ]
+}

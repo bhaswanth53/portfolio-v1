@@ -1,0 +1,33 @@
+.navbar {
+    @apply w-full flex items-center justify-center;
+
+    .container {
+        @apply w-[85%] h-full max-w-[1320px] py-4;
+    }
+
+    &__content {
+        @apply flex flex-row gap-2 items-center;
+
+        &--logo {
+            @apply flex flex-row gap-2 items-center flex-grow;
+
+            img  {
+                @apply w-9 h-9;
+            }
+
+            span {
+                @apply font-text text-base tracking-[0.5px];
+            }
+        }
+
+        &--menus {
+            .menu {
+                @apply list-none inline-flex items-center gap-2;
+
+                &__item {
+                    @apply p-2 font-text text-sm;
+                }
+            }
+        }
+    }
+}

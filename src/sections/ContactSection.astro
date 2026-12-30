@@ -1,7 +1,7 @@
 ---
 import Iconir from "../primitives/Iconir.astro"
 import Section from "../primitives/Section.astro"
-import Button, { ButtonIconAlign, ButtonSizes, ButtonTags, ButtonTypes } from "../primitives/Button.astro"
+import Button, { ButtonSizes, ButtonTags, ButtonTypes } from "../primitives/Button.astro"
 import { ButtonThemes } from "../primitives/Button.astro"
 import contact from "../data/contact.json";
 ---
@@ -39,8 +39,7 @@ import contact from "../data/contact.json";
                     <Button
                         class="send"
                         text="Send an email"
-                        hasIcon={true}
-                        icon="iconoir-arrow-right"
+                        rightIcon="iconoir-arrow-right"
                         buttonType={ButtonTypes.SOLID}
                         buttonTheme={ButtonThemes.PRIMARY}
                         buttonSize={ButtonSizes.SMALL}
@@ -51,12 +50,10 @@ import contact from "../data/contact.json";
                     <Button
                         class="copy"
                         text="Copy email"
-                        hasIcon={true}
-                        icon="iconoir-copy"
+                        leftIcon="iconoir-copy"
                         buttonType={ButtonTypes.SOLID}
                         buttonTheme={ButtonThemes.SECONDARY}
                         buttonSize={ButtonSizes.SMALL}
-                        iconAlign={ButtonIconAlign.LEFT}
                     />
                 </div>
             </div>
@@ -76,12 +73,10 @@ import contact from "../data/contact.json";
                             <td>
                                 <Button
                                     text={contact.mastodon}
-                                    hasIcon={true}
-                                    icon="iconoir-arrow-up-right"
+                                    rightIcon="iconoir-arrow-up-right"
                                     buttonType={ButtonTypes.LINK}
                                     buttonTheme={ButtonThemes.PRIMARY}
                                     buttonSize={ButtonSizes.SMALL}
-                                    iconAlign={ButtonIconAlign.RIGHT}
                                     tag={ButtonTags.A}
                                     href={contact.mastodon}
                                     target="_blank"
@@ -95,12 +90,10 @@ import contact from "../data/contact.json";
                             <td>
                                 <Button
                                     text={contact.github}
-                                    hasIcon={true}
-                                    icon="iconoir-arrow-up-right"
+                                    rightIcon="iconoir-arrow-up-right"
                                     buttonType={ButtonTypes.LINK}
                                     buttonTheme={ButtonThemes.PRIMARY}
                                     buttonSize={ButtonSizes.SMALL}
-                                    iconAlign={ButtonIconAlign.RIGHT}
                                     tag={ButtonTags.A}
                                     href={contact.github}
                                     target="_blank"
@@ -114,12 +107,10 @@ import contact from "../data/contact.json";
                             <td>
                                 <Button
                                     text={contact.codeberg}
-                                    hasIcon={true}
-                                    icon="iconoir-arrow-up-right"
+                                    rightIcon="iconoir-arrow-up-right"
                                     buttonType={ButtonTypes.LINK}
                                     buttonTheme={ButtonThemes.PRIMARY}
                                     buttonSize={ButtonSizes.SMALL}
-                                    iconAlign={ButtonIconAlign.RIGHT}
                                     tag={ButtonTags.A}
                                     href={contact.codeberg}
                                     target="_blank"
@@ -133,12 +124,10 @@ import contact from "../data/contact.json";
                             <td>
                                 <Button
                                     text={contact.medium}
-                                    hasIcon={true}
-                                    icon="iconoir-arrow-up-right"
+                                    rightIcon="iconoir-arrow-up-right"
                                     buttonType={ButtonTypes.LINK}
                                     buttonTheme={ButtonThemes.PRIMARY}
                                     buttonSize={ButtonSizes.SMALL}
-                                    iconAlign={ButtonIconAlign.RIGHT}
                                     tag={ButtonTags.A}
                                     href={contact.medium}
                                     target="_blank"
@@ -152,12 +141,10 @@ import contact from "../data/contact.json";
                             <td>
                                 <Button
                                     text={contact.codepen}
-                                    hasIcon={true}
-                                    icon="iconoir-arrow-up-right"
+                                    rightIcon="iconoir-arrow-up-right"
                                     buttonType={ButtonTypes.LINK}
                                     buttonTheme={ButtonThemes.PRIMARY}
                                     buttonSize={ButtonSizes.SMALL}
-                                    iconAlign={ButtonIconAlign.RIGHT}
                                     tag={ButtonTags.A}
                                     href={contact.codepen}
                                     target="_blank"
