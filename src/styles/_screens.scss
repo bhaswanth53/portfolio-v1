@@ -1,0 +1,47 @@
+@use 'sass:map';
+
+$breakpoints: (
+    xs: 360px,
+    sm: 640px,
+    md: 768px,
+    lg: 1024px,
+    xl: 1280px,
+    xxl: 1441px
+);
+
+// Min-width (Mobile first)
+@mixin min($breakpoint) {
+    $size: map.get($breakpoints, $breakpoint);
+    @if $size != null {
+        @media (min-width: $size) {
+            @content;
+        }
+    } @else {
+        @warn "Breakpoint '#{$breakpoint}' not found.";
+    }
+}
+
+// Max-width (Desktop first) — fixed with -0.02px
+@mixin max($breakpoint) {
+    $size: map.get($breakpoints, $breakpoint);
+    @if $size != null {
+        @media (max-width: calc(#{$size} - 0.02px)) {
+            @content;
+        }
+    } @else {
+        @warn "Breakpoint '#{$breakpoint}' not found.";
+    }
+}
+
+// Between two breakpoints
+@mixin between($min-bp, $max-bp) {
+    $min: map.get($breakpoints, $min-bp);
+    $max: map.get($breakpoints, $max-bp);
+    @if $min != null and $max != null {
+        @media (min-width: $min) and (max-width: calc(#{$max} - 0.02px)) {
+            @content;
+        }
+    } @else {
+        @warn "One or both breakpoints '#{$min-bp}' or '#{$max-bp}' not found.";
+    }
+}

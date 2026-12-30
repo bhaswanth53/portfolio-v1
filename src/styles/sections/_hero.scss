@@ -2,7 +2,7 @@
 
 .hero {
     .container {
-        @apply flex items-center justify-center pt-28 pb-28;
+        @apply flex items-center justify-center py-16;
     }
 
     &__content {
@@ -13,7 +13,7 @@
             content: "";
             background-image: radial-gradient(
                 circle,
-                utils.dark_light_rgba(0.1) 1px,
+                utils.dark_light_rgba(0.3) 1px,
                 transparent 1px
             );
             background-size: 20px 20px;
@@ -30,7 +30,15 @@
         }
 
         .label {
-            @apply text-dark-light text-center text-sm font-label;
+            @apply flex flex-row gap-2 items-center;
+
+            .line {
+                @apply h-[1px] bg-dark-light w-20;
+            }
+
+            .text {
+                @apply text-dark-light text-center text-sm tracking-[0.5px] font-semibold font-label;
+            }
         }
 
         .name {
@@ -45,8 +53,8 @@
             @apply text-dark-light text-center text-xl font-text;
         }
 
-        .explore {
-            @apply mt-5;
+        .button-group {
+            @apply mt-5 flex flex-row gap-4;
         }
     }
 }

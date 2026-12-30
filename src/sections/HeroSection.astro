@@ -1,23 +1,43 @@
 ---
 import Section from "../primitives/Section.astro";
-import Button, { ButtonSizes, ButtonTypes } from "../primitives/Button.astro";
+import Button, { ButtonSizes, ButtonTags, ButtonThemes, ButtonTypes } from "../primitives/Button.astro";
 import LogoImage from "../images/logo.png";
 ---
 
 <Section class="hero">
     <div class="hero__content">
         <img src={LogoImage.src} class="logo" alt="Bhaswanth Chiruthanuru" />
-        <span class="label">Hi, my name is</span>
+        <span class="label">
+            <span class="line"></span>
+            <span class="text">Hi, my name is</span>
+            <span class="line"></span>
+        </span>
         <h1 class="name">Bhaswanth Chiruthanuru</h1>
         <h3 class="tagline">I build things for the web</h3>
         <p class="description">Full-stack developer creating fast, elegant, and reliable products for people on the internet.</p>
-        <Button
-            class="explore"
-            text="Explore My Writing"
-            hasIcon={true}
-            icon="iconoir-arrow-right"
-            buttonType={ButtonTypes.RIBBON}
-            buttonSize={ButtonSizes.MEDIUM}
-        />
+        <div class="button-group">
+            <Button
+                class="explore"
+                text="View Projects"
+                hasIcon={true}
+                icon="iconoir-arrow-right"
+                buttonType={ButtonTypes.RIBBON}
+                buttonSize={ButtonSizes.MEDIUM}
+                tag={ButtonTags.A}
+                href="#"
+            />
+
+            <Button
+                class="explore"
+                text="Explore My Writing"
+                hasIcon={true}
+                icon="iconoir-arrow-right"
+                buttonType={ButtonTypes.SOLID}
+                buttonTheme={ButtonThemes.SECONDARY}
+                buttonSize={ButtonSizes.MEDIUM}
+                tag={ButtonTags.A}
+                href="#"
+            />
+        </div>
     </div>
 </Section>

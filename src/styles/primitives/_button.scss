@@ -49,6 +49,10 @@
 
     &__secondary {
         @apply text-dark-light border-dark-light;
+
+        &:hover {
+            @apply bg-dark-light text-light;
+        }
     }
 
     &--xsmall {
