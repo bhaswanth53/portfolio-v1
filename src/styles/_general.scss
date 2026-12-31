@@ -10,7 +10,9 @@ body {
     border-color: utils.dark_light_rgba(0.3);
 
     .container {
-        @apply w-[85%] h-full max-w-[1320px] border-l border-r border-solid p-9;
+        @apply w-[90%] h-full max-w-[1320px] border-l border-r border-solid p-4;
+        @apply md:w-[90%] md:p-6;
+        @apply lg:w-[85%] lg:p-9;
         border-color: utils.dark_light_rgba(0.3);
     }
 

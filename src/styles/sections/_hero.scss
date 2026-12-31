@@ -1,8 +1,10 @@
 @use "../utils" as utils;
+@use "../screens" as screen;
 
 .hero {
     .container {
-        @apply flex items-center justify-center py-16;
+        @apply flex items-center justify-center;
+        @apply md:py-16;
     }
 
     &__content {
@@ -31,14 +33,15 @@
         }
 
         .label {
-            @apply flex flex-row gap-2 items-center;
+            @apply flex flex-row gap-2 items-center max-w-full;
 
             .line {
-                @apply h-[1px] bg-dark-light w-20;
+                @apply h-[1px] bg-dark-light w-14;
+                @apply md:w-20;
             }
 
             .text {
-                @apply text-dark-light text-center text-sm tracking-[0.5px] font-semibold font-label;
+                @apply text-dark-light text-center text-sm flex-grow flex-shrink-0 tracking-[0.5px] font-semibold font-label;
             }
         }
 
@@ -57,7 +60,12 @@
         }
 
         .button-group {
-            @apply mt-5 flex flex-row gap-4;
+            @apply mt-5 flex flex-col gap-4;
+            @apply sm:flex-row;
+
+            @include screen.max(md) {
+                @apply justify-center items-center;
+            }
         }
     }
 }

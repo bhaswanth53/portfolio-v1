@@ -32,7 +32,8 @@
             }
 
             &--availability {
-                @apply p-4 border border-solid border-dark-light flex flex-row gap-3 items-center;
+                @apply p-4 border border-solid border-dark-light flex flex-col gap-3 items-center;
+                @apply sm:flex-row;
 
                 .label {
                     @apply flex flex-row gap-2 px-5 items-center text-xs font-text uppercase tracking-[0.5px] font-semibold;
@@ -43,7 +44,11 @@
                 }
 
                 .text {
-                    @apply pl-6 border-l border-solid border-dark-light text-xs font-label font-semibold tracking-[0.5px] leading-5;
+                    @apply border-solid pt-6 border-t border-dark-light text-xs font-label font-semibold tracking-[0.5px] leading-5;
+
+                    @include screen.min(sm) {
+                        @apply pl-6 border-l pt-0 border-t-0;
+                    }
                 }
             }
         }
@@ -65,18 +70,24 @@
             }
 
             .email {
-                @apply flex flex-row gap-4 border border-solid border-dark-light items-center mt-5;
+                @apply flex flex-row gap-1 border border-solid border-dark-light items-center mt-5;
+                @apply sm:gap-2;
+                @apply md:gap-4;
 
                 .symbol {
-                    @apply p-2 bg-dark-light text-light text-2xl w-12 h-12 flex items-center justify-center;
+                    @apply p-1 bg-dark-light text-light text-xl w-8 h-8 flex items-center justify-center flex-shrink-0;
+                    @apply sm:p-2 sm:text-2xl sm:w-12 sm:h-12;
                 }
 
                 .text {
-                    @apply text-xl font-text font-bold text-dark-light text-center flex-grow tracking-[0.5px];
+                    @apply text-xs p-1 font-text font-bold text-dark-light flex-grow tracking-[0.5px];
+                    @apply sm:text-xl sm:p-2;
+                    @apply md:text-center;
                 }
 
                 &__buttons {
-                    @apply pt-6 flex flex-row gap-4;
+                    @apply pt-6 flex flex-col gap-4;
+                    @apply sm:flex-row;
                 }
             }
 
@@ -89,6 +100,15 @@
 
                 &__logo {
                     @apply text-2xl;
+                }
+
+                &__button {
+                    @apply text-left w-full;
+                    word-wrap: anywhere;
+
+                    span {
+                        @apply flex-grow;
+                    }
                 }
             }
         }
