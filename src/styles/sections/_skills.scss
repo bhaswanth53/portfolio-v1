@@ -1,6 +1,7 @@
 .skills {
     &__content {
-        @apply grid grid-cols-2 gap-6;
+        @apply grid grid-cols-1 gap-6;
+        @apply lg:grid-cols-2;
     }
 
     &__group {

@@ -4,18 +4,22 @@
     }
 
     &__card {
-        @apply p-6 border border-solid border-dark-light flex flex-row gap-8 items-center;
+        @apply p-6 border border-solid border-dark-light flex flex-col gap-4;
+        @apply lg:flex-row lg:items-center lg:gap-8;
 
         .tenure {
-            @apply bg-dark-light text-light font-label py-2 px-4 w-fit;
+            @apply bg-dark-light text-light text-sm font-label py-1 px-2 w-fit;
+            @apply lg:py-2 lg:px-4 lg:text-base;
 
             &__parent {
-                @apply flex-shrink-0 w-2/12;
+                @apply flex-shrink-0;
+                @apply lg:w-2/12;
             }
         }
 
         .company {
-            @apply flex flex-col gap-1 flex-shrink-0 border-l-4 border-solid border-dark-light pl-8 w-4/12;
+            @apply flex flex-col gap-1 flex-shrink-0;
+            @apply lg:w-4/12 lg:border-l-4 lg:border-solid lg:border-dark-light lg:pl-8;
 
             &__name {
                 @apply text-2xl font-heading text-dark-light;
@@ -27,16 +31,18 @@
         }
 
         .responsibilities {
-            @apply border-l border-solid border-dark-light pl-8;
+            @apply lg:border-l lg:border-solid lg:border-dark-light lg:pl-8;
 
             ul {
                 @apply list-none;
 
                 li {
-                    @apply relative pl-5 mb-1 text-sm font-text;
+                    @apply relative pl-5 mb-1 font-text text-base;
+                    @apply lg:text-sm;
 
                     &::before {
-                        @apply absolute left-0 top-[5px] rounded-sm w-2 h-2 bg-dark-light;
+                        @apply absolute left-0 top-[7px] rounded-sm w-2 h-2 bg-dark-light;
+                        @apply lg:top-[5px];
                         content: "";
                     }
                 }

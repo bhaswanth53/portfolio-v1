@@ -26,7 +26,8 @@
         }
 
         .logo {
-            @apply w-48;
+            @apply w-40;
+            @apply lg:w-48;
         }
 
         .label {
@@ -42,11 +43,13 @@
         }
 
         .name {
-            @apply text-dark text-center text-7xl font-heading font-semibold;
+            @apply text-dark text-center text-4xl font-heading font-semibold;
+            @apply lg:text-7xl;
         }
 
         .tagline {
-            @apply text-dark-light text-center text-4xl font-heading;
+            @apply text-dark-light text-center text-3xl font-heading;
+            @apply lg:text-4xl;
         }
 
         .description {

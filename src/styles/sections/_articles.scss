@@ -4,7 +4,8 @@
     }
 
     &__card {
-        @apply py-4 border-b border-solid border-dark-light flex flex-row items-center gap-5;
+        @apply py-4 border-b border-solid border-dark-light flex gap-5 flex-col-reverse;
+        @apply lg:flex-row lg:items-center;
 
         &--body {
             @apply flex-grow flex flex-col gap-2 relative pl-6;
@@ -51,7 +52,8 @@
             @apply flex-shrink-0;
 
             img {
-                @apply w-64 border border-solid border-dark-light flex-shrink-0;
+                @apply w-full border border-solid border-dark-light flex-shrink-0;
+                @apply lg:w-64;
             }
         }
     }

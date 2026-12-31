@@ -21,6 +21,10 @@
         {
             "label": "Contact",
             "link": "#contact"
+        },
+        {
+            "label": "Blog",
+            "link": "/blog"
         }
     ]
 }

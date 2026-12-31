@@ -12,7 +12,7 @@
             @apply flex flex-row gap-2 items-center flex-grow;
 
             img  {
-                @apply w-9 h-9;
+                @apply w-8 h-8;
             }
 
             span {
@@ -22,7 +22,8 @@
 
         &--menus {
             .menu {
-                @apply list-none inline-flex items-center gap-2;
+                @apply list-none hidden items-center gap-2;
+                @apply lg:inline-flex;
 
                 &__item {
                     @apply p-2 font-text text-sm;

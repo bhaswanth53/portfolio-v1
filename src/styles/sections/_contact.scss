@@ -1,6 +1,9 @@
+@use "../screens" as screen;
+
 .contact {
     &__content {
-        @apply grid grid-cols-2 gap-5;
+        @apply grid grid-cols-1 gap-5;
+        @apply lg:grid-cols-2;
     }
 
     &__card {
@@ -8,15 +11,19 @@
             @apply flex flex-col gap-6;
 
             &--head {
-                @apply flex flex-col gap-4 relative pl-6;
+                @apply flex flex-col gap-4 relative;
+                @apply lg:pl-6;
 
-                &::before {
-                    content: "";
-                    @apply absolute left-0 top-0 w-2 h-16 bg-dark-light;
+                @include screen.min(lg) {
+                    &::before {
+                        content: "";
+                        @apply absolute left-0 top-0 w-2 h-16 bg-dark-light;
+                    }
                 }
 
                 .heading {
-                    @apply text-5xl font-heading text-dark-light;
+                    @apply text-2xl font-heading text-center text-dark-light;
+                    @apply lg:text-5xl lg:text-left;
                 }
 
                 .text {
@@ -42,7 +49,8 @@
         }
 
         &--links {
-            @apply border-l border-solid border-dark-light pl-5 flex flex-col gap-6;
+            @apply flex flex-col gap-6;
+            @apply lg:border-l lg:border-solid lg:border-dark-light lg:pl-5;
 
             .label {
                 @apply flex flex-row items-center gap-2;
