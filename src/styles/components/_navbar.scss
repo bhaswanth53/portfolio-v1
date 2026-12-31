@@ -26,7 +26,13 @@
                 @apply lg:inline-flex;
 
                 &__item {
-                    @apply p-2 font-text text-sm;
+                    a {
+                        @apply p-2 font-text text-sm;
+                    }
+                }
+
+                &__hamburger {
+                    @apply lg:hidden;
                 }
             }
         }

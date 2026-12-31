@@ -8,15 +8,24 @@ import Button, { ButtonSizes, ButtonTags, ButtonThemes, ButtonTypes } from "../p
         <div class="navbar__content">
             <div class="navbar__content--logo">
                 <img src="/images/logo-bg.png" alt="Bhaswanth Chiruthanuru" />
-                <span>Bhaswanth Chiruthanuru</span>
+                <span>Bhaswanth</span>
             </div>
 
             <div class="navbar__content--menus">
                 <ul class="menu">
                     {nav.menus.map((menu) => (
-                        <li><a class="menu__item" href={menu.link}>{menu.label}</a></li>
+                        <li class="menu__item"><a href={menu.link}>{menu.label}</a></li>
                     ))}
                 </ul>
+
+                <Button
+                    class="menu__hamburger"
+                    leftIcon="iconoir-menu"
+                    text="Menu"
+                    buttonSize={ButtonSizes.SMALL}
+                    buttonType={ButtonTypes.SOLID}
+                    buttonTheme={ButtonThemes.SECONDARY}
+                />
             </div>
         </div>
     </div>
